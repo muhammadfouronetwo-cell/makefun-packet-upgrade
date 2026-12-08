@@ -3,7 +3,11 @@
 
 import os
 
-ENTRY = 'Bloom the seasoning packet in hot sesame oil with a spoon of chili crisp and a crushed garlic clove for 20 seconds before the water hits — the broth turns glossy, smoky and alive.'
+ENTRY = (
+    "Bloom the seasoning packet in hot sesame oil with chili crisp and "
+    "crushed garlic for 20 seconds before the water hits — the broth "
+    "turns glossy, smoky and alive."
+)
 
 
 def main() -> None:
