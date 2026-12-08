@@ -1,20 +1,20 @@
-# Entry for make.fun bounty u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8.
-# Writes the entry text to /output/entry.txt (cap 180 characters).
+# Packet-upgrade entry: one line, written to /output/entry.txt.
 
 import os
 
-ENTRY = (
-    "Bloom the seasoning packet in hot sesame oil with chili crisp and "
-    "crushed garlic for 20 seconds before the water hits — the broth "
-    "turns glossy, smoky and alive."
-)
+PARTS = [
+    "Bloom the seasoning packet in sizzling sesame oil with chili",
+    "crisp and crushed garlic for 20 seconds before the water",
+    "hits — the broth turns glossy, smoky and alive.",
+]
+ENTRY = " ".join(PARTS)
 
 
-def main() -> None:
+def write_entry() -> None:
     os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(ENTRY + "\n")
+    with open("/output/entry.txt", "w", encoding="utf-8") as handle:
+        handle.write(ENTRY + "\n")
 
 
 if __name__ == "__main__":
-    main()
+    write_entry()
